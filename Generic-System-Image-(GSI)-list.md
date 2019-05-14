@@ -35,7 +35,8 @@ Here's a collection of available GSI ROMs, in order to keep it easy to choose wh
 |Havoc-OS|NFound|[Download](https://androidfilehost.com/?w=files&flid=290552&sort_by=date&sort_dir=DESC)|A - A/B|arm64|
 |ion|NFound|[Download](https://androidfilehost.com/?w=files&flid=290933&sort_by=date&sort_dir=DESC)|A - A/B|arm64|
 |LegionOS|NFound|[Download](https://androidfilehost.com/?w=files&flid=292989&sort_by=date&sort_dir=DESC)|A|arm64|
-|LineageOS|AndyYan|[XDA](https://forum.xda-developers.com/project-treble/trebleenabled-device-development/-t3908029) / [Download](https://sourceforge.net/projects/andyyan-gsi/files/)|A - A/B|arm - arm64|
+|LineageOS|AndyYan|[XDA](https://forum.xda-developers.com/project-treble/trebleenabled-device-development/-t3908029/amp/) / [Download](https://sourceforge.net/projects/andyyan-gsi/files/)|A - A/B|arm - arm64|
+|LineageOS|Deepflex|[XDA](https://forum.xda-developers.com/project-treble/trebleenabled-device-development/-t3840801/amp/) / [Download](https://mega.nz/#F!3XwFlAaC!VdzCKlrR-f6D-a8oEz9JkQ)|A - A/B|arm64|
 |LiquidRemix|NFound|[Download](https://androidfilehost.com/?w=files&flid=291978&sort_by=date&sort_dir=DESC)|A - A/B|arm - arm64|
 |LLuviaOS|NFound|[Download](https://androidfilehost.com/?w=files&flid=291872&sort_by=date&sort_dir=DESC)|A - A/B|arm - arm64|
 |MSM-Xtended|NFound|[Download](https://androidfilehost.com/?w=files&flid=289558&sort_by=date&sort_dir=DESC)|A|arm64|
