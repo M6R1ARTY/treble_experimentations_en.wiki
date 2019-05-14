@@ -41,6 +41,7 @@ Here's a collection of available GSI ROMs, in order to keep it easy to choose wh
 |MSM-Xtended|NFound|[Download](https://androidfilehost.com/?w=files&flid=289558&sort_by=date&sort_dir=DESC)|A|arm64|
 |NitrogenOS|NFound|[Download](https://androidfilehost.com/?w=files&flid=289421&sort_by=date&sort_dir=DESC)|A - A/B|arm - arm64|
 |Pixel Dust|NFound|[Download](https://androidfilehost.com/?w=files&flid=290365&sort_by=date&sort_dir=DESC)|A|arm64|
+|Pixel Experience|EnesSastim|[XDA](https://forum.xda-developers.com/project-treble/trebleenabled-device-development/-t3833294/amp/) / [Download](https://github.com/EnesSastim/Downloads/releases)|A - A/B|arm - arm64|
 |Pixel Experience|NFound|[Download](https://androidfilehost.com/?w=files&flid=291933&sort_by=date&sort_dir=DESC)|A - A/B|arm - arm64|
 |PixelDirty|NFound|[Download](https://androidfilehost.com/?w=files&flid=292133&sort_by=date&sort_dir=DESC)|A - A/B|arm64|
 |POSP|NFound|[Download](https://androidfilehost.com/?w=files&flid=291595&sort_by=date&sort_dir=DESC)|A - A/B|arm64|
