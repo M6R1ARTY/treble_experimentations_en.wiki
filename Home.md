@@ -29,11 +29,11 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Blackview A20]]|a20|✓ (Go)|A|arm|
 |[[Blackview BV9500 Pro]]|MT6763|✓|A|arm64|
 |[[Blackview BV9600 Pro]]|S700 *?*|✓|A|arm64|
-|[[bq Aquaris C]]|jeice|✓|A|arm|
+|[[BQ Aquaris C]]|jeice|✓|A|arm|
 |[[Chuwi Hi9 Air]]|n/a|✓|A|arm64|
 |[[Doogee Y8]]|Y8|✓|A/B|arm64|
 |[[Elephone U Pro]]|U_Pro|✓|A/B|arm64|
-|[[Essential PH-1]]|mata|✓|A/B|arm64|
+|[[Essential Phone (PH-1)]]|mata|✓|A/B|arm64|
 |[[General Mobile GM 5 Plus]]|shamrock||A|arm64|
 |[[General Mobile GM 8]]|GM8_sprout|✓|A/B|arm64|
 |[[General Mobile GM 8 GO]]|GM8_go|✓(Go)|A|arm|
@@ -103,7 +103,6 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Nokia X5]]|pda|✓|A/B|arm64|
 |[[Nokia X6]]|drg|✓|A/B|arm64|
 |[[Nokia X71]]|tas|✓|A/B|arm64|
-|[[Nubia Red Magic]]|NX609J|✓|A|arm64|
 |[[OnePlus 3 / 3T]]|oneplus3||A|arm64|
 |[[OnePlus 5 and 5T]]|cheeseburger and dumpling|✓|A|arm64|
 |[[OnePlus 6]]|enchilada|✓|A/B|arm64|
@@ -124,7 +123,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Samsung Galaxy Tab A 10.1]]|gtaxlwifi and gtaxllte||A|arm64|
 |[[Samsung Galaxy Tab S3 9.3]]|gts3lwifi and gts3llte||A|arm64|
 |[[Samsung Galaxy Tab S4 10.5]]|gts4lwifi and gts4llte|✓|A|arm64|
-|[[Sharp AQUOS S2]]|ss2 / sat|✓|A/B|arm64|
+|[[Sharp Aquos S2]]|ss2 / sat|✓|A/B|arm64|
 |[[Sony Xperia XA2, XA2 Plus and XA2 Ultra]]|pioneer, voyager and discovery|✓|A/B|arm64|
 |[[Sony Xperia XZ]]|kagura||A|arm64|
 |[[Sony Xperia XZ1 and XZ1 Compact]]|poplar and lilac|✓|A|arm64|
@@ -142,8 +141,9 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Xiaomi Mi 6]]|sagit||A|arm64|
 |[[Xiaomi Mi 6X]]|wayne|✓|A|arm64|
 |[[Xiaomi Mi 8]]|dipper|✓|A|arm64|
-|[[Xiaomi Mi 8 EE / 8 Pro / 8 UD (China)]]|ursa and equuleus|✓|A|arm64|
+|[[Xiaomi Mi 8 EE]]|ursa|✓|A|arm64|
 |[[Xiaomi Mi 8 Lite]]|platina|✓|A|arm64|
+|[[Xiaomi Mi 8 Pro / 8 UD (China)]]|equuleus|✓|A|arm64|
 |[[Xiaomi Mi 8 SE]]|sirius|✓|A|arm64|
 |[[Xiaomi Mi 9]]|cepheus|✓|A/B|arm64|
 |[[Xiaomi Mi 9 SE]]|grus|✓|A/B|arm64|
@@ -160,9 +160,9 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Xiaomi Mi Pad 4]]|clover|✓|A|arm64|
 |[[Xiaomi Redmi 3 / 3 Pro]]|ido||A|arm64|
 |[[Xiaomi Redmi 3S / Prime / 3X]]|land||A|arm64|
+|[[Xiaomi Redmi 4 Pro / Prime]]|markw||A|arm64|
 |[[Xiaomi Redmi 4A]]|rolex||A|arm64|
 |[[Xiaomi Redmi 4X]]|santoni||A|arm64|
-|[[Xiaomi Redmi 4 Pro/Prime]]|markw||A|arm64|
 |[[Xiaomi Redmi 5]]|rosy||A|arm64|
 |[[Xiaomi Redmi 5 Plus / Note 5 (India)]]|vince||A|arm64|
 |[[Xiaomi Redmi 5A]]|riva||A|arm64|
@@ -179,5 +179,6 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Xiaomi Redmi Note 7 Pro]]|violet|✓|A/B|arm64|
 |[[Xiaomi Redmi S2 / Y2 (India)]]|ysl|✓|A|arm|
 |[[ZTE Axon 7]]|axon7||A|arm64|
+|[[ZTE Nubia Red Magic]]|NX609J|✓|A|arm64|
 |[[ZUK Z2 Plus and Z2 Pro]]|z2_plus and z2_row||A|arm64|
 
