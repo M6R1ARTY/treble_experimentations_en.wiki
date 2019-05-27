@@ -19,11 +19,12 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |:-:|:-:|:-:|:-:|:-:|
 |[[Alldocube M5]]|n/a|✓|A|arm64|
 |[[AllView V3 Viper]]|v3_viper|✓|A|arm64|
-|[[Asus Zenfone Live (L1)]]|x00rd|✓ (Go)|A|arm|
-|[[Asus Zenfone Lite (L1)]]|x00r_5|✓|A|arm64|
+|[[Asus Zenfone Live L1 (ZA550KL)]]|x00rd|✓ (Go)|A|arm|
+|[[Asus Zenfone Lite L1]]|x00r_5|✓|A|arm64|
 |[[Asus ZenFone Max M1 (ZB555KL)]]|x00pd|✓|A|arm64|
 |[[Asus ZenFone Max M1 (ZB556KL)]]|x00pd|✓|A|arm64|
 |[[Asus ZenFone Max Pro M1]]|x00td|✓|A|arm64|
+|[[Asus ZenFone Max Pro M2]]|x01bd|✓|A|arm64|
 |[[Asus ZenFone 5Z]]|ZS620KL/ZS621KL|✓|A/B|arm64|
 |[[Barnes & Noble Nook Tablet 10.1"]]|BNTV650|✓|A|arm64|
 |[[Blackview A20]]|a20|✓ (Go)|A|arm|
