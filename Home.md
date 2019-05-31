@@ -31,7 +31,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Blackview BV9500 Pro]]|MT6763|✓|A|arm64|
 |[[Blackview BV9600 Pro]]|S700 *?*|✓|A|arm64|
 |[[BQ Aquaris C]]|jeice|✓|A|arm|
-|[[Chuwi Hi9 Air]]|n/a|✓|A|arm64|
+|[[Chuwi Hi9 Air]]|-|✓|A|arm64|
 |[[Doogee Y8]]|Y8|✓|A/B|arm64|
 |[[Elephone U Pro]]|U_Pro|✓|A/B|arm64|
 |[[Essential Phone (PH-1)]]|mata|✓|A/B|arm64|
@@ -116,8 +116,10 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Samsung Galaxy A7 (2018)]]|a7y18lte|✓|A|arm64|
 |[[Samsung Galaxy A8 and A8 Plus (Exynos)]]|jackpotlte and jackpot2lte||A|arm64|
 |[[Samsung Galaxy J2 Core]]|j2corelte|✓ (Go)|A|arm|
-|[[Samsung Galaxy J4]]|j4ltejx|✓|A|arm_binder64|
-|[[Samsung Galaxy J6]]|j6ltexx|✓|A|arm_binder64|
+|[[Samsung Galaxy J4 (2018)]]|j4ltejx|✓|A|arm_binder64|
+|[[Samsung Galaxy J5 (2017)]]|j5y17lte||A|arm_binder64|
+|[[Samsung Galaxy J6 (2018)]]|j6ltexx|✓|A|arm_binder64|
+|[[Samsung Galaxy J7 (2017)]]|j7y17lte||A|arm_binder64|
 |[[Samsung Galaxy S3 Neo]]|s3ve3g||A|arm|
 |[[Samsung Galaxy S6 and S6 Edge]]|zeroflte and zerolte||A|arm64|
 |[[Samsung Galaxy S9 and S9 Plus (Exynos)]]|starlte and star2lte|✓|A|arm64|
@@ -130,7 +132,9 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Sony Xperia XZ]]|kagura||A|arm64|
 |[[Sony Xperia XZ1 and XZ1 Compact]]|poplar and lilac|✓|A|arm64|
 |[[Sony Xperia XZ2 and XZ2 Compact]]|akari and apollo|✓|A/B|arm64|
-|[[UMIDIGI F1 / F1 Play]]|f1|✓|A/B|arm64|
+|[[Umidigi A3]]|-|✓|A|arm64|
+|[[Umidigi A3 Pro]]|-|✓|A|arm64|
+|[[Umidigi F1]]|f1|✓|A/B|arm64|
 |[[Wiko Lenny5]]|w_k400|✓ (Go)|A|arm|
 |[[Wiko View Max]]|p200|✓|A|arm|
 |[[Wileyfox Swift]]|crackling||A|arm64|
@@ -181,6 +185,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Xiaomi Redmi Note 7 Pro]]|violet|✓|A/B|arm64|
 |[[Xiaomi Redmi S2 / Y2 (India)]]|ysl|✓|A|arm|
 |[[ZTE Axon 7]]|axon7||A|arm64|
+|[[ZTE Blade V9]]|-|✓|A|arm64|
 |[[ZTE Nubia Red Magic]]|nx609j|✓|A|arm64|
 |[[ZTE Nubia Z17 and Z17s]]|nx563j and nx595j||A|arm64|
 |[[ZUK Z2 Plus and Z2 Pro]]|z2_plus and z2_row||A|arm64|
