@@ -32,6 +32,7 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Blackview BV9600 Pro]]|S700 *?*|✓|A|arm64|
 |[[BQ Aquaris C]]|jeice|✓|A|arm|
 |[[Chuwi Hi9 Air]]|-|✓|A|arm64|
+|[[Coolpad Cool Changer S1 (LeEco Cool 1S)]]|-||A|arm64|
 |[[Doogee Y8]]|Y8|✓|A/B|arm64|
 |[[Elephone U Pro]]|U_Pro|✓|A/B|arm64|
 |[[Essential Phone (PH-1)]]|mata|✓|A/B|arm64|
@@ -76,19 +77,20 @@ Devices where someone has claimed to have successfully booted a version of phh's
 |[[Lenovo Z5]]|L78011|✓|A/B|arm64|
 |[[LG V30]]|joan||A|arm64|
 |[[LG G7 ThinQ™️]]|judyln|✓|A/B|arm64|
-|[[Moto E5]]|nora|✓|A|arm|
-|[[Moto E5 Plus]]|hannah|✓|A|arm|
-|[[Moto G5]]|cedric||A|arm64|
-|[[Moto G5 Plus]]|potter||A|arm64|
-|[[Moto G5S]]|montana||A|arm64|
-|[[Moto G6]]|ali|✓|A|arm|
-|[[Moto G6 Play]]|aljeter|✓|A|arm|
-|[[Moto G6 Plus]]|evert|✓|A/B|arm64|
+|[[Motorola Moto E5]]|nora|✓|A|arm|
+|[[Motorola Moto E5 Plus]]|hannah|✓|A|arm|
+|[[Motorola Moto G5]]|cedric||A|arm64|
+|[[Motorola Moto G5 Plus]]|potter||A|arm64|
+|[[Motorola Moto G5S]]|montana||A|arm64|
+|[[Motorola Moto G6]]|ali|✓|A|arm|
+|[[Motorola Moto G6 Play]]|aljeter|✓|A|arm|
+|[[Motorola Moto G6 Plus]]|evert|✓|A/B|arm64|
+|[[Motorola Moto X4]]|payton||A/B|arm64|
+|[[Motorola Moto Z]]|griffin||A|arm64|
+|[[Motorola Moto Z Play]]|addison||A|arm64|
+|[[Motorola Moto Z2 Force]]|nash||A/B|arm64|
 |[[Motorola One]]|deen|✓|A/B|arm64|
 |[[Motorola One Power]]|chef|✓|A/B|arm64|
-|[[Moto X4]]|payton||A/B|arm64|
-|[[Moto Z]]|griffin||A|arm64|
-|[[Moto Z Play]]|addison||A|arm64|
 |[[Nokia 1]]|frt|✓ (Go)|A|arm|
 |[[Nokia 2.1]]|e2m|✓ (Go)|A|arm|
 |[[Nokia 3.1]]|es2|✓|A/B|arm64|
